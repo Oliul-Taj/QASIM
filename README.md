@@ -25,4 +25,4 @@ Built in April–May 2025.
 Python, Ultralytics YOLOv8, OpenCV, TensorFlow (CRNN), scikit-learn, NGSPICE / PySpice, FastAPI, Flutter.
 
 ## Team BURAQ
-Built as a team for the AI Hackathon 2025. The hackathon submission repo is [Safius-Sifat/AIHackathon-Team-Buraq](https://github.com/Safius-Sifat/AIHackathon-Team-Buraq). My part was the ML pipeline and the integration.
+Built as a team for the AI Hackathon 2025. The hackathon submission repo is [Safius-Sifat/AIHackathon-Team-Buraq](https://github.com/Safius-Sifat/AIHackathon-Team-Buraq).
